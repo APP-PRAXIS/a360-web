@@ -800,12 +800,15 @@ function iniciarChatWhatsapp() {
    a mano si se añade o cambia una página. */
 const INDICE_BUSQUEDA = [
   // Asesoría
-  { sitio: 'asesoria', titulo: 'Inicio', ruta: '/a360-web/asesoria/', palabras: 'inicio asesoria fiscal contable laboral societaria un despacho cuatro especialidades' },
+  { sitio: 'asesoria', titulo: 'Inicio', ruta: '/a360-web/asesoria/', palabras: 'inicio asesoria fiscal contable laboral societaria trafico extranjeria nautica un despacho todas tus gestiones' },
   { sitio: 'asesoria', titulo: 'Todos los servicios', ruta: '/a360-web/asesoria/servicios.html', palabras: 'servicios asesoria' },
   { sitio: 'asesoria', titulo: 'Asesoría fiscal', ruta: '/a360-web/asesoria/servicios.html#fiscal', palabras: 'fiscal impuestos iva irpf modelo 130 303 declaracion renta sociedades hacienda' },
   { sitio: 'asesoria', titulo: 'Gestión contable', ruta: '/a360-web/asesoria/servicios.html#contable', palabras: 'contable contabilidad libros oficiales cuentas anuales' },
   { sitio: 'asesoria', titulo: 'Constitución de sociedades', ruta: '/a360-web/asesoria/servicios.html#societaria', palabras: 'societaria constituir sociedad alta autonomos sl' },
   { sitio: 'asesoria', titulo: 'Asesoría laboral', ruta: '/a360-web/asesoria/servicios.html#laboral', palabras: 'laboral nominas contratos seguros sociales' },
+  { sitio: 'asesoria', titulo: 'Tráfico y vehículos', ruta: '/a360-web/asesoria/servicios.html#trafico', palabras: 'trafico vehiculos coche moto dgt transferencia matriculacion baja duplicado permiso circulacion' },
+  { sitio: 'asesoria', titulo: 'Extranjería', ruta: '/a360-web/asesoria/servicios.html#extranjeria', palabras: 'extranjeria nie residencia permiso trabajo arraigo reagrupacion nacionalidad tie' },
+  { sitio: 'asesoria', titulo: 'Gestión náutica', ruta: '/a360-web/asesoria/servicios.html#nautica', palabras: 'nautica barco embarcacion velero yate capitania matriculacion titulo patron' },
   { sitio: 'asesoria', titulo: 'Calendario fiscal', ruta: '/a360-web/asesoria/servicios.html#calendario-fiscal', palabras: 'calendario fiscal plazos trimestral fechas' },
   { sitio: 'asesoria', titulo: 'Quiénes somos', ruta: '/a360-web/asesoria/nosotros.html', palabras: 'quienes somos nosotros' },
   { sitio: 'asesoria', titulo: 'Nuestro equipo', ruta: '/a360-web/asesoria/nosotros.html#equipo', palabras: 'equipo trato directo sin intermediarios' },
