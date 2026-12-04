@@ -389,6 +389,20 @@ body.asesoria .nav-flotante--oscura .desplegable__panel a:focus-visible {
   .bento-servicios > *:nth-child(4) { grid-column: 2; grid-row: 3; }
 }
 
+/* Trámites (tráfico, extranjería, náutica): fila de tres bajo el bento de
+   las cuatro áreas. Sin counter-reset para que la numeración siga en 05 */
+.bento-servicios--tramites {
+  counter-reset: none;
+  margin-top: var(--e-4);
+}
+@media (min-width: 860px) {
+  .bento-servicios.bento-servicios--tramites {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: none;
+  }
+  .bento-servicios.bento-servicios--tramites > * { grid-column: auto; grid-row: auto; }
+}
+
 .servicio-grande {
   position: relative;
   isolation: isolate;

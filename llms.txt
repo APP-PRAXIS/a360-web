@@ -1,13 +1,13 @@
 # A360
 
-> A360 Ibiza Asesores, S.L. es una empresa con sede en Santa Eulalia del Río (Ibiza, Islas Baleares, España) que opera bajo una misma marca dos líneas de negocio independientes: **A360 Asesoría** (asesoría fiscal, contable, laboral y de constitución de sociedades) y **A360 Marketing** (branding, redes sociales, publicidad digital, estrategia y diseño y desarrollo web). Atiende a autónomos, pymes y particulares en toda España, con atención presencial también en Ibiza y Baleares.
+> A360 Ibiza Asesores, S.L. es una empresa con sede en Santa Eulalia del Río (Ibiza, Islas Baleares, España) que opera bajo una misma marca dos líneas de negocio independientes: **A360 Asesoría** (asesoría fiscal, contable, laboral y de constitución de sociedades, y trámites de tráfico, extranjería y náutica) y **A360 Marketing** (branding, redes sociales, publicidad digital, estrategia y diseño y desarrollo web). Atiende a autónomos, pymes y particulares en toda España, con atención presencial también en Ibiza y Baleares.
 
 ## A360 Asesoría
 
-Asesoría fiscal, contable, laboral y de constitución de sociedades para empresas y autónomos de toda España, con sede en Ibiza.
+Asesoría fiscal, contable, laboral y de constitución de sociedades, y gestión de trámites de tráfico (vehículos), extranjería y náutica, para empresas, autónomos y particulares de toda España, con sede en Ibiza.
 
-- [Inicio](https://www.asesores360.com/asesoria/): presentación de las cuatro áreas de servicio.
-- [Servicios](https://www.asesores360.com/asesoria/servicios.html): asesoría fiscal, gestión contable, constitución de sociedades y asesoría laboral, con calendario fiscal.
+- [Inicio](https://www.asesores360.com/asesoria/): presentación de las áreas de servicio.
+- [Servicios](https://www.asesores360.com/asesoria/servicios.html): asesoría fiscal, gestión contable, constitución de sociedades, asesoría laboral, tráfico y vehículos, extranjería y gestión náutica, con calendario fiscal.
 - [Nosotros](https://www.asesores360.com/asesoria/nosotros.html): cómo trabaja el equipo, misión, visión y valores.
 - [Contacto](https://www.asesores360.com/asesoria/contacto.html): formulario, WhatsApp, teléfono y horario de atención.
 
